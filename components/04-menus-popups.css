@@ -62,10 +62,14 @@ panelview toolbarseparator {
 
 #bookmarkproperties {
   --background-color-canvas: var(--firefoxcss-item-bg-color) !important;
-  --background-color-box: color-mix(in srgb, var(--firefoxcss-item-bg-color) 80%, black) !important;
+  --background-color-box: color-mix(
+    in srgb,
+    var(--firefoxcss-item-bg-color) 80%,
+    black
+  ) !important;
 }
 
-.browserContainer>findbar .findbar-textbox {
+.browserContainer > findbar .findbar-textbox {
   background-color: var(--firefoxcss-item-bg-color) !important;
 }
 
@@ -80,9 +84,11 @@ panelview toolbarseparator {
   border-top: none !important;
 }
 
-#PersonalToolbar[customizing] toolbarpaletteitem[place='toolbar']>toolbarspring,
-#nav-bar[customizing] toolbarpaletteitem[place='toolbar']>toolbarspring,
-#customization-container toolbarpaletteitem[place='palette']>toolbarspring {
+#PersonalToolbar[customizing]
+  toolbarpaletteitem[place="toolbar"]
+  > toolbarspring,
+#nav-bar[customizing] toolbarpaletteitem[place="toolbar"] > toolbarspring,
+#customization-container toolbarpaletteitem[place="palette"] > toolbarspring {
   outline: 1px solid var(--firefoxcss-customize-view-flex-space) !important;
   outline-offset: -3px !important;
   border-radius: 6px !important;
@@ -93,7 +99,9 @@ panelview toolbarseparator {
 }
 
 /* OS-Specific Customization Panel Styling */
-:root:not([platform="macos"]) #customization-panelWrapper>.panel-arrowcontent {
+:root:not([platform="macos"])
+  #customization-panelWrapper
+  > .panel-arrowcontent {
   border-radius: 10px !important;
   background-color: var(--firefoxcss-customize-view-overflow-menu) !important;
 }

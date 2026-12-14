@@ -58,13 +58,18 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 }
 
 /* Dims favicons on inactive tabs, fades smoothly */
-.tabbrowser-tab:not([selected]):not([multiselected]):not(:hover) .tab-icon-image {
+.tabbrowser-tab:not([selected]):not([multiselected]):not(:hover)
+  .tab-icon-image {
   opacity: 0.8 !important;
   transition: opacity 100ms ease !important;
 }
 
 /* Inactive tab hover: swaps to hover color when mouse is over */
-:root:not([lwtheme]) #tabbrowser-tabs .tabbrowser-tab:hover>.tab-stack>.tab-background:not([selected]) {
+:root:not([lwtheme])
+  #tabbrowser-tabs
+  .tabbrowser-tab:hover
+  > .tab-stack
+  > .tab-background:not([selected]) {
   border: 0 !important;
   border-radius: var(--firefoxcss-border-radius) !important;
   background-image: none !important;
@@ -73,7 +78,10 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 }
 
 /* Active tab: flat background, no shadow or outline */
-:root:not([lwtheme]) #tabbrowser-tabs .tabbrowser-tab .tab-background[selected] {
+:root:not([lwtheme])
+  #tabbrowser-tabs
+  .tabbrowser-tab
+  .tab-background[selected] {
   border: 0 !important;
   border-radius: var(--firefoxcss-border-radius) !important;
   background-image: none !important;
@@ -83,7 +91,10 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 }
 
 /* Multiselected tabs: same flat style as active tab */
-:root:not([lwtheme]) #tabbrowser-tabs .tabbrowser-tab .tab-background[multiselected] {
+:root:not([lwtheme])
+  #tabbrowser-tabs
+  .tabbrowser-tab
+  .tab-background[multiselected] {
   border: 0 !important;
   border-radius: var(--firefoxcss-border-radius) !important;
   background-image: none !important;
@@ -97,7 +108,10 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   display: flex !important;
   opacity: 0;
   visibility: collapse !important;
-  transition: opacity 0.15s ease, visibility 0.15s ease, background-color 0.15s ease !important;
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease,
+    background-color 0.15s ease !important;
 }
 
 #navigator-toolbox .tabbrowser-tab:not([pinned]):hover .tab-close-button {
@@ -107,50 +121,83 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 }
 
 /* Dragging tab blur effect */
-:root:not([lwtheme]) #tabbrowser-tabs[movingtab]>#tabbrowser-arrowscrollbox>.tabbrowser-tab:is([selected], [multiselected]) .tab-background {
-  background-color: color-mix(in srgb, var(--firefoxcss-tab-active-bg-color) 50%, transparent) !important;
+:root:not([lwtheme])
+  #tabbrowser-tabs[movingtab]
+  > #tabbrowser-arrowscrollbox
+  > .tabbrowser-tab:is([selected], [multiselected])
+  .tab-background {
+  background-color: color-mix(
+    in srgb,
+    var(--firefoxcss-tab-active-bg-color) 50%,
+    transparent
+  ) !important;
   backdrop-filter: blur(12px);
 }
 
 /* Horizontal Layout */
 
 @media not -moz-pref("sidebar.verticalTabs") {
-
   .tab-audio-button {
-    #tabbrowser-tabs:is([orient="horizontal"]) &:not([pinned]):not([crashed]):is([soundplaying], [muted], [activemedia-blocked]) {
+    #tabbrowser-tabs:is([orient="horizontal"])
+      &:not([pinned]):not([crashed]):is(
+        [soundplaying],
+        [muted],
+        [activemedia-blocked]
+      ) {
       color: var(--firefoxcss-tab-speaker-icon-color) !important;
-      --button-text-color-ghost: var(--firefoxcss-tab-speaker-icon-color) !important;
+      --button-text-color-ghost: var(
+        --firefoxcss-tab-speaker-icon-color
+      ) !important;
       border-radius: 20px !important;
       transform: scale(1);
       filter: drop-shadow(-1px 1px 1px light-dark(#0000002e, #00000052));
       border: none !important;
       background-color: transparent !important;
-      transition: transform 150ms ease-in-out, fill 100ms ease-in-out, background-color 100ms ease-in-out !important;
+      transition:
+        transform 150ms ease-in-out,
+        fill 100ms ease-in-out,
+        background-color 100ms ease-in-out !important;
       --button-border-radius: 20px !important;
 
       &:hover {
         background-color: var(--firefoxcss-tab-speaker-color) !important;
         color: var(--firefoxcss-tab-speaker-icon-hover-color) !important;
-        --button-text-color-ghost-hover: var(--firefoxcss-tab-speaker-icon-hover-color) !important;
+        --button-text-color-ghost-hover: var(
+          --firefoxcss-tab-speaker-icon-hover-color
+        ) !important;
         transform: scale(0.8);
         border: none !important;
-        transition: transform 150ms ease-in-out, fill 100ms ease-in-out, background-color 100ms ease-in-out, filter 100ms ease-in-out !important;
+        transition:
+          transform 150ms ease-in-out,
+          fill 100ms ease-in-out,
+          background-color 100ms ease-in-out,
+          filter 100ms ease-in-out !important;
       }
 
       &:hover:active {
         color: var(--firefoxcss-tab-speaker-icon-hover-color) !important;
-        --button-text-color-ghost-active: var(--firefoxcss-tab-speaker-icon-hover-color) !important;
+        --button-text-color-ghost-active: var(
+          --firefoxcss-tab-speaker-icon-hover-color
+        ) !important;
       }
     }
   }
 
-  .tabbrowser-tab[pinned] .tab-icon-overlay:not([crashed]):is([soundplaying], [muted], [activemedia-blocked]) {
+  .tabbrowser-tab[pinned]
+    .tab-icon-overlay:not([crashed]):is(
+      [soundplaying],
+      [muted],
+      [activemedia-blocked]
+    ) {
     background-image: none !important;
     background-color: #0000002e !important;
     backdrop-filter: blur(6px);
     border: 1px solid #ffffff29 !important;
     fill: var(--firefoxcss-tab-speaker-icon-color) !important;
-    transition: transform 100ms ease-in-out, fill 100ms ease-in-out, background-color 100ms ease-in-out;
+    transition:
+      transform 100ms ease-in-out,
+      fill 100ms ease-in-out,
+      background-color 100ms ease-in-out;
 
     &:hover {
       fill: var(--firefoxcss-tab-speaker-icon-color) !important;
@@ -166,7 +213,9 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   }
 
   #tabbrowser-tabs .tabbrowser-tab:not([pinned]) {
-    transition: min-width 50ms ease-out, max-width 50ms ease-out !important;
+    transition:
+      min-width 50ms ease-out,
+      max-width 50ms ease-out !important;
   }
 
   #tabbrowser-tabs .tabbrowser-tab[fadein]:not([pinned]) {
@@ -175,7 +224,8 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
     flex-grow: 1 !important;
   }
 
-  #tabbrowser-tabs:not([overflow]) .tabbrowser-tab[selected][fadein]:not([pinned]) {
+  #tabbrowser-tabs:not([overflow])
+    .tabbrowser-tab[selected][fadein]:not([pinned]) {
     max-width: var(--firefoxcss-tab-max-width) !important;
   }
 
@@ -193,7 +243,7 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
     border: 0 !important;
   }
 
-  #scrollbutton-up~spacer {
+  #scrollbutton-up ~ spacer {
     border-color: transparent !important;
   }
 }
@@ -201,18 +251,40 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 /* Native Vertical Tabs Layout */
 
 @media -moz-pref("sidebar.verticalTabs") {
-
-  .tabbrowser-tab .tab-icon-overlay:not([crashed]):is([soundplaying], [muted], [activemedia-blocked]),
-  .tabbrowser-tab[pinned] .tab-icon-overlay:not([crashed]):is([soundplaying], [muted], [activemedia-blocked]) {
+  .tabbrowser-tab
+    .tab-icon-overlay:not([crashed]):is(
+      [soundplaying],
+      [muted],
+      [activemedia-blocked]
+    ),
+  .tabbrowser-tab[pinned]
+    .tab-icon-overlay:not([crashed]):is(
+      [soundplaying],
+      [muted],
+      [activemedia-blocked]
+    ) {
     background-image: none !important;
     background-color: #0000002e !important;
     backdrop-filter: blur(6px);
     fill: var(--firefoxcss-tab-speaker-icon-color) !important;
-    transition: transform 100ms ease-in-out, fill 100ms ease-in-out, background-color 100ms ease-in-out;
+    transition:
+      transform 100ms ease-in-out,
+      fill 100ms ease-in-out,
+      background-color 100ms ease-in-out;
   }
 
-  .tabbrowser-tab .tab-icon-overlay:not([crashed]):is([soundplaying], [muted], [activemedia-blocked]):hover,
-  .tabbrowser-tab[pinned] .tab-icon-overlay:not([crashed]):is([soundplaying], [muted], [activemedia-blocked]):hover {
+  .tabbrowser-tab
+    .tab-icon-overlay:not([crashed]):is(
+      [soundplaying],
+      [muted],
+      [activemedia-blocked]
+    ):hover,
+  .tabbrowser-tab[pinned]
+    .tab-icon-overlay:not([crashed]):is(
+      [soundplaying],
+      [muted],
+      [activemedia-blocked]
+    ):hover {
     fill: var(--firefoxcss-tab-speaker-icon-color) !important;
     border: 1px solid #ffffff29 !important;
     background-color: #ffffff14 !important;
@@ -221,7 +293,7 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   }
 }
 
-tab-group[collapsed]>.tabbrowser-tab {
+tab-group[collapsed] > .tabbrowser-tab {
   visibility: collapse !important;
 }
 
@@ -231,7 +303,7 @@ tab-group[collapsed]>.tabbrowser-tab {
       --uc-justify-content: center;
     }
 
-    scrollbox[orient="horizontal"]>slot {
+    scrollbox[orient="horizontal"] > slot {
       justify-content: var(--uc-justify-content, initial);
     }
   }
@@ -249,7 +321,9 @@ tab-group[collapsed]>.tabbrowser-tab {
   margin-inline: 2px !important;
 }
 
-#tabbrowser-tabs tab-split-view-wrapper:not([hasactivetab]) .tabbrowser-tab:last-child {
+#tabbrowser-tabs
+  tab-split-view-wrapper:not([hasactivetab])
+  .tabbrowser-tab:last-child {
   border-inline-start: 0px solid transparent !important;
 }
 
@@ -342,7 +416,10 @@ tab-group[collapsed]>.tabbrowser-tab {
   }
 }
 
-#TabsToolbar #tabbrowser-tabs .tabbrowser-tab[usercontextid] .tab-background:not([selected]) {
+#TabsToolbar
+  #tabbrowser-tabs
+  .tabbrowser-tab[usercontextid]
+  .tab-background:not([selected]) {
   background: var(--identity-tab-color) !important;
   opacity: 0.3 !important;
 }
@@ -352,7 +429,6 @@ tab-group[collapsed]>.tabbrowser-tab {
 }
 
 @media -moz-pref("browser.tabs.fadeOutUnloadedTabs") {
-
   .tabbrowser-tab[pending] .tab-icon-stack,
   .tabbrowser-tab[pending] .tab-text.tab-label {
     opacity: 0.33 !important;
@@ -360,7 +436,6 @@ tab-group[collapsed]>.tabbrowser-tab {
 }
 
 @media -moz-pref("mod.disable.tab.preview.panel.fully") {
-
   #tab-preview-panel,
   #tabbrowser-tab-tooltip {
     display: none !important;
