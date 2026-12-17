@@ -261,7 +261,8 @@ Global Variables & Native Overrides
   /* Global Font Override */
   font-family: monospace !important;
   /* Only apply on Linux */
-  font-size: 13px !important;
+  font-size: 12px !important;
+  /* default windows font size: 12px */
 }
 
 :root:not([lwtheme]) {
