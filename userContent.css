@@ -1,8 +1,8 @@
 /*
  * 1. FIREFOX DEVTOOLS (Developer Tools)
  */
-@-moz-document url-prefix("chrome://devtools/content/"), url-prefix("about:devtools"), url-prefix("chrome://devtools/") {
-
+@-moz-document url-prefix("chrome://devtools/content/"), url-prefix("about:devtools"), url-prefix("chrome://devtools/")
+{
   /* Apply custom monospace font globally across DevTools */
   :not(.icon):not([class*="icon"]):not(.devtools-button):not(.theme-icon) {
     font-family: monospace !important;
@@ -29,7 +29,6 @@
  */
 
 @-moz-document url-prefix("about:") {
-
   :host,
   body,
   moz-page-nav *,
@@ -39,12 +38,21 @@
   }
 
   button[role="tab"],
-  button:not([id="logging-menu"], [class*="webextension"], [class*="devtools"]) {
+  button:not(
+    [id="logging-menu"],
+    [class*="webextension"],
+    [class*="devtools"]
+  ) {
     font-family: sans-serif !important;
     font-weight: 500 !important;
   }
 
-  button:not([id="logging-menu"], [class*="webextension"], [class*="devtools"]) {}
+  button:not(
+    [id="logging-menu"],
+    [class*="webextension"],
+    [class*="devtools"]
+  ) {
+  }
 
   table * {
     font-family: monospace !important;
@@ -86,7 +94,6 @@
   button:not([slot="action"]) * {
     font-family: monospace !important;
   }
-
 }
 
 @-moz-document url-prefix("about:firefoxview") {
@@ -101,7 +108,8 @@
   }
 }
 
-@-moz-document url-prefix("about:third-party") {}
+@-moz-document url-prefix("about:third-party") {
+}
 
 @-moz-document url-prefix("about:serviceworkers") {
   body {
@@ -109,9 +117,11 @@
   }
 }
 
-@-moz-document url-prefix("about:certificate") {}
+@-moz-document url-prefix("about:certificate") {
+}
 
-@-moz-document url-prefix("about:debugging") {}
+@-moz-document url-prefix("about:debugging") {
+}
 
 @-moz-document url-prefix("about:logging") {
   select {
@@ -122,9 +132,8 @@
 
 @-moz-document url-prefix("about:networking") {
   body {
-    font-size: 13px !important
+    font-size: 13px !important;
   }
-
 }
 
 @-moz-document url-prefix("about:policies") {
@@ -159,16 +168,17 @@
     border: 1px solid white !important;
 
     /* Motion */
-    transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease !important;
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease,
+      box-shadow 0.15s ease !important;
     cursor: pointer !important;
-
   }
 
   button[id="main-button"] .button-background {
     background-color: transparent !important;
     background: transparent !important;
     box-shadow: none !important;
-
   }
 
   button[id="main-button"] {
@@ -185,7 +195,10 @@
     border: 1px solid white !important;
 
     /* Motion */
-    transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease !important;
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease,
+      box-shadow 0.15s ease !important;
     cursor: pointer !important;
   }
 
@@ -193,7 +206,6 @@
   dialog button:hover {
     background-color: #383741 !important;
     border-color: rgba(255, 255, 255, 0.3) !important;
-
   }
 
   button:active,
