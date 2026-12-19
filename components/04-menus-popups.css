@@ -2,7 +2,7 @@
 CONTEXT MENUS, HAMBURGER MENU, POPUPS & DIALOGS
 */
 
-/* 1. Typography Overrides */
+/* --- [1. Typography Overrides] --- */
 
 /* Monospace UI elements */
 #appMenu-popup,
@@ -41,7 +41,13 @@ button[part="dialog-button"],
   font-family: sans-serif !important;
 }
 
-/* 2. Menu & Panel Compact Spacing */
+/* Un-bold the "Extensions" header in the toolbar popup */
+#unified-extensions-view .panel-header > h1,
+span[data-l10n-id="unified-extensions-header-title"] {
+  font-weight: 500 !important; /* do not use > 600 px */
+}
+
+/* --- [2. Menu & Panel Compact Spacing] --- */
 
 menupopup menuitem,
 menupopup menu,
@@ -58,7 +64,7 @@ panelview toolbarseparator {
   margin-bottom: 2px !important;
 }
 
-/* 3. Dialogs & Dialog Surfaces */
+/* --- [3. Dialogs & Dialog Surfaces] --- */
 
 #bookmarkproperties {
   --background-color-canvas: var(--firefoxcss-item-bg-color) !important;
@@ -73,7 +79,7 @@ panelview toolbarseparator {
   background-color: var(--firefoxcss-item-bg-color) !important;
 }
 
-/* 4. Customization Mode View */
+/* --- [4. Customization Mode View] --- */
 
 #customization-container {
   background-image: none !important;

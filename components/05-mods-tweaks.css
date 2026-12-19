@@ -2,7 +2,7 @@
 WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
 */
 
-/* 1. Window Control Buttons (Windows) */
+/* --- [1. Window Control Buttons (Windows)] --- */
 
 @media (-moz-platform: windows) {
   .titlebar-buttonbox-container {
@@ -37,8 +37,8 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   .titlebar-buttonbox-container .titlebar-button {
     border-radius: var(--toolbarbutton-border-radius);
     padding: 10px !important;
-    padding-left: 10px !important;
-    padding-right: 10px !important;
+    /* padding-left: 10px !important; */
+    /* padding-right: 10px !important; */
     margin-left: 0px !important;
     margin-right: 0px !important;
   }
@@ -98,10 +98,10 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
       }
 
       #tabs-newtab-button {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        border: 1px dotted red !important;
+        /* display: flex !important; */
+        /* align-items: center !important; */
+        /* justify-content: center !important; */
+        /* border: 1px dotted red !important; */
         margin-left: 3px !important;
         margin-top: 5px !important;
         align-self: center !important;
@@ -164,7 +164,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 2. Miscellaneous Status Panel & Menus */
+/* --- [2. Miscellaneous Status Panel & Menus] --- */
 
 #statuspanel-label {
   background-color: light-dark(oklch(0.98 0.004 200), black) !important;
@@ -208,7 +208,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   display: initial !important;
 }
 
-/* 3. Theme Colors & Backgrounds */
+/* --- [3. Theme Colors & Backgrounds] --- */
 
 :root[privatebrowsingmode="temporary"] {
   --tabpanel-background-color: var(--firefoxcss-main-bg-color) !important;
@@ -240,7 +240,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   filter: var(--firefoxcss-private-browsing-drop-shadow) !important;
 }
 
-/* 4. Linux Support */
+/* --- [4. Linux Support] --- */
 
 @media (-moz-platform: linux) {
   #tabbrowser-tabs:not([secondarytext-unsupported]) .tab-label-container {
@@ -373,7 +373,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 5. Window Frame Styles */
+/* --- [5. Window Frame Styles] --- */
 
 @media -moz-pref("mod.main.window.frame.style-1") or -moz-pref("mod.main.window.frame.style-2") {
   #tabbrowser-tabpanels[splitview] .split-view-panel.split-view-panel-active {
@@ -462,7 +462,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 6. Transparent & Centered Bookmarks Bar */
+/* --- [6. Transparent & Centered Bookmarks Bar] --- */
 
 @media -moz-pref("mod.transparent.bookmarks-bar") or -moz-pref("mod.transparent.bookmarks-bar.centered") {
   :root {
@@ -512,7 +512,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 7. Floating Pop-out Search Bar */
+/* --- [7. Floating Pop-out Search Bar] --- */
 
 @media -moz-pref("mod.popout.searchbar") or -moz-pref("mod.popout.searchbar.no-animation") {
   @keyframes mod-urlbarFlyIn2 {
@@ -569,7 +569,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 8. System-wide Blurs */
+/* --- [8. System-wide Blurs] --- */
 
 @media -moz-pref("mod.panel-menu.blur") or -moz-pref("mod.searchbar.blur") or -moz-pref("mod.vertical-tabs.expand.blur") or -moz-pref("mod.combined.extra.blur") {
   @media -moz-pref("mod.panel-menu.blur") or -moz-pref("mod.combined.extra.blur") {
@@ -588,12 +588,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
     panel#identity-popup,
     panel#sidebarMenu-popup,
     panel#ctrlTab-panel,
-
-    panel#notification-popup,
     panel#appMenu-notification-popup,
-    /* add-on installed / update doorhangers */
-    panel#pageActionPanel,
-
     menupopup#contentAreaContextMenu,
     menupopup#tabContextMenu,
     menupopup#toolbar-context-menu,
@@ -645,7 +640,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* 9. Permanent Pre-tab Spacer Removal */
+/* --- [9. Permanent Pre-tab Spacer Removal] --- */
 
 /* #TabsToolbar .titlebar-spacer[type="pre-tabs"],
 #TabsToolbar .titlebar-spacer[type="post-tabs"],
@@ -668,7 +663,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   margin-inline-start: 0px !important;
 }
 
-/* 10. Taskbar Tab Window Control Buttons */
+/* --- [10. Taskbar Tab Window Control Buttons] --- */
 
 :root[taskbartab] .titlebar-restore {
   display: none !important;
