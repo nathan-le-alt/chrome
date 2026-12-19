@@ -26,15 +26,15 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
 }
 
 .tabbrowser-tab:not([visuallyselected]):hover :is(.tab-label, .tab-icon-stack) {
-  opacity: 0.4 !important;
+  opacity: 0.8 !important;
   transition: opacity 0.15s ease-in-out !important;
 }
 
 /* Removes the thin vertical divider lines Firefox draws between tabs by default */
-.tabbrowser-tab::after,
-.tabbrowser-tab::before {
-  border-left: none !important;
-}
+/* .tabbrowser-tab::after, */
+/* .tabbrowser-tab::before { */
+/*   border-left: none !important; */
+/* } */
 
 /* Removes gap after pinned tabs so the next tab sits flush */
 #pinned-tabs-container[orient="horizontal"] {
@@ -256,12 +256,6 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
       [soundplaying],
       [muted],
       [activemedia-blocked]
-    ),
-  .tabbrowser-tab[pinned]
-    .tab-icon-overlay:not([crashed]):is(
-      [soundplaying],
-      [muted],
-      [activemedia-blocked]
     ) {
     background-image: none !important;
     background-color: #0000002e !important;
@@ -274,12 +268,6 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   }
 
   .tabbrowser-tab
-    .tab-icon-overlay:not([crashed]):is(
-      [soundplaying],
-      [muted],
-      [activemedia-blocked]
-    ):hover,
-  .tabbrowser-tab[pinned]
     .tab-icon-overlay:not([crashed]):is(
       [soundplaying],
       [muted],
@@ -374,7 +362,7 @@ tab-group[collapsed] > .tabbrowser-tab {
       box-shadow: none !important;
     }
 
-    &:hover .tabbrowser-tab:hover .tab-background {
+    & .tabbrowser-tab:hover .tab-background {
       box-shadow: none !important;
     }
   }
@@ -410,7 +398,7 @@ tab-group[collapsed] > .tabbrowser-tab {
       box-shadow: none !important;
     }
 
-    &:hover .tabbrowser-tab:hover .tab-background {
+    & .tabbrowser-tab:hover .tab-background {
       box-shadow: none !important;
     }
   }

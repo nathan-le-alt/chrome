@@ -105,10 +105,10 @@ Address Bar, Search Bar, and Navbar Buttons
   display: none !important;
 }
 
-#back-button .toolbarbutton-icon,
-#forward-button .toolbarbutton-icon {
-  padding: calc(var(--toolbarbutton-padding-inner) + 1px) !important;
-}
+/* #back-button .toolbarbutton-icon, */
+/* #forward-button .toolbarbutton-icon { */
+/*   padding: calc(var(--toolbarbutton-padding-inner) + 1px) !important; */
+/* } */
 
 #back-button > .toolbarbutton-icon {
   border: none !important;

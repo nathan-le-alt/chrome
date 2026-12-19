@@ -308,22 +308,22 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
         order: -1 !important;
       }
 
-      @media (-moz-platform: windows) {
-        #navigator-toolbox .titlebar-buttonbox-container {
-          & .titlebar-min {
-            order: 3 !important;
-          }
+      /* @media (-moz-platform: windows) { */
+      /*   #navigator-toolbox .titlebar-buttonbox-container { */
+      /*     & .titlebar-min { */
+      /*       order: 3 !important; */
+      /*     } */
 
-          & .titlebar-max,
-          & .titlebar-restore {
-            order: 2 !important;
-          }
+      /*     & .titlebar-max, */
+      /*     & .titlebar-restore { */
+      /*       order: 2 !important; */
+      /*     } */
 
-          & .titlebar-close {
-            order: 1 !important;
-          }
-        }
-      }
+      /*     & .titlebar-close { */
+      /*       order: 1 !important; */
+      /*     } */
+      /*   } */
+      /* } */
     }
   }
 
