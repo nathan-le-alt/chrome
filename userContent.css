@@ -67,6 +67,20 @@
   }
 }
 
+@-moz-document url-prefix("about:addons") {
+  moz-segmented-control-item,
+  moz-button {
+    --button-font-weight: 500 !important;
+  }
+
+  moz-segmented-control-item::part(button),
+  moz-segmented-control-item::part(moz-button-label),
+  moz-button::part(button),
+  moz-button::part(moz-button-label) {
+    font-weight: 500 !important;
+  }
+}
+
 @-moz-document url-prefix("about:config") {
   body {
     font-weight: normal !important;
@@ -218,5 +232,16 @@
   dialog button:focus-visible {
     outline: 2px solid #00ddff !important;
     outline-offset: 2px !important;
+  }
+}
+
+/*
+ * 3. View Source Window
+ */
+@-moz-document url-prefix("view-source:") {
+  pre,
+  span,
+  a {
+    font-weight: normal !important;
   }
 }
