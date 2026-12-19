@@ -2,26 +2,26 @@
  * TABS & TABBAR (HORIZONTAL, NATIVE VERTICAL, SPLIT VIEWS)
  */
 
-/* --- [01. Base Tab Height & Active/Inactive Status] --- */
+/* // 01 - Base Tab Height & Active/Inactive Status */
 
 :root {
   --tab-min-height: 32px !important;
 }
 
-/* Active tab: adds a white underline below the selected tab */
+/* -- Active tab: adds a white underline below the selected tab */
 .tabbrowser-tab[visuallyselected] .tab-content {
   border-bottom: 2px solid light-dark(#1a1a1a, #ffffff) !important;
   margin-bottom: 4px !important;
 }
 
-/* Active tab: removes the default focus ring, shadow, and border Firefox draws around it */
+/* -- Active tab: removes the default focus ring, shadow, and border Firefox draws around it */
 .tabbrowser-tab[visuallyselected] .tab-background {
   outline: none !important;
   box-shadow: none !important;
   border: none !important;
 }
 
-/* Active tab: forces full opacity so it stands out from inactive tabs */
+/* -- Active tab: forces full opacity so it stands out from inactive tabs */
 .tabbrowser-tab:not([visuallyselected]) :is(.tab-label, .tab-icon-stack) {
   opacity: 0.5 !important;
   transition: opacity 0.15s ease-in-out !important;
@@ -38,37 +38,37 @@
 /*   border-left: none !important; */
 /* } */
 
-/* Removes gap after pinned tabs so the next tab sits flush */
+/* -- Removes gap after pinned tabs so the next tab sits flush */
 #pinned-tabs-container[orient="horizontal"] {
   margin-inline-end: 0px !important;
 }
 
-/* Fades tab label color changes smoothly instead of snapping */
+/* -- Fades tab label color changes smoothly instead of snapping */
 .tabbrowser-tab .tab-label-container .tab-label {
   transition: color 100ms ease !important;
 }
 
-/* Removes border and shadow under the tab bar */
+/* -- Removes border and shadow under the tab bar */
 #navigator-toolbox {
   --tabs-border-color: transparent !important;
   --tabs-navbar-shadow-size: 0px !important;
 }
 
-/* Hides the loading fill animation on tab favicons */
+/* -- Hides the loading fill animation on tab favicons */
 #tabbrowser-tabs {
   --tab-loading-fill: transparent !important;
 }
 
-/* Dims favicons on inactive tabs, fades smoothly */
+/* -- Dims favicons on inactive tabs, fades smoothly */
 .tabbrowser-tab:not([selected]):not([multiselected]):not(:hover)
   .tab-icon-image {
   opacity: 0.8 !important;
   transition: opacity 100ms ease !important;
 }
 
-/* --- [02. Tab Backgrounds, Close Button & Drag Blur] ---*/
+/* // 02 - Tab Backgrounds, Close Button & Drag Blur */
 
-/* Inactive tab hover: swaps to hover color when mouse is over */
+/* -- Inactive tab hover: swaps to hover color when mouse is over */
 :root:not([lwtheme])
   #tabbrowser-tabs
   .tabbrowser-tab:hover
@@ -81,7 +81,7 @@
   box-shadow: var(--firefoxcss-normal-tabs-box-shadow) !important;
 }
 
-/* Active tab: flat background, no shadow or outline */
+/* -- Active tab: flat background, no shadow or outline */
 :root:not([lwtheme])
   #tabbrowser-tabs
   .tabbrowser-tab
@@ -94,7 +94,7 @@
   outline: none !important;
 }
 
-/* Multiselected tabs: same flat style as active tab */
+/* -- Multiselected tabs: same flat style as active tab */
 :root:not([lwtheme])
   #tabbrowser-tabs
   .tabbrowser-tab
@@ -107,7 +107,7 @@
   box-shadow: none !important;
 }
 
-/* Show Tab close button on hover */
+/* -- Show Tab close button on hover */
 #navigator-toolbox .tabbrowser-tab:not([pinned]) .tab-close-button {
   display: flex !important;
   opacity: 0;
@@ -124,7 +124,7 @@
   border-radius: 100% !important;
 }
 
-/* Dragging tab blur effect */
+/* -- Dragging tab blur effect */
 :root:not([lwtheme])
   #tabbrowser-tabs[movingtab]
   > #tabbrowser-arrowscrollbox
@@ -138,7 +138,7 @@
   backdrop-filter: blur(12px);
 }
 
-/* --- [03. Horizontal Layout] --- */
+/* // 03 - Horizontal Layout */
 
 @media not -moz-pref("sidebar.verticalTabs") {
   .tab-audio-button {
@@ -252,7 +252,7 @@
   }
 }
 
-/* --- [04. Native Vertical Tabs Layout] --- */
+/* // 04 - Native Vertical Tabs Layout */
 
 @media -moz-pref("sidebar.verticalTabs") {
   .tabbrowser-tab
@@ -285,7 +285,7 @@
   }
 }
 
-/* --- [05. Tab Groups & Centered Tabs] --- */
+/* // 05 - Tab Groups & Centered Tabs */
 
 tab-group[collapsed] > .tabbrowser-tab {
   visibility: collapse !important;
@@ -303,7 +303,7 @@ tab-group[collapsed] > .tabbrowser-tab {
   }
 }
 
-/* --- [06. Split View Fixes] --- */
+/* // 06 - Split View Fixes */
 
 #tabbrowser-tabpanels[splitview] .split-view-splitter {
   border: 1px solid transparent !important;
@@ -410,7 +410,7 @@ tab-group[collapsed] > .tabbrowser-tab {
   }
 }
 
-/* --- [07. Containers, Unloaded Tabs & Preview Panel] --- */
+/* // 07 - Containers, Unloaded Tabs & Preview Panel */
 
 #TabsToolbar
   #tabbrowser-tabs
