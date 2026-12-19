@@ -3,22 +3,23 @@
  */
 
 :root {
-  /* --- [1. Base Surface Colors] --- */
+  /* --- [01. Base Surface Colors] --- */
 
-  /* Darkest surface: urlbar, active tab */
+  /* [1.1] Darkest surface: urlbar, active tab */
   --firefoxcss-main-bg-color: light-dark(
     oklch(0.98 0.003 200),
     oklch(0.23 0.005 240)
   );
 
-  /* Lighter surface: toolbar background */
+  /* [1.2] Lighter surface: toolbar background */
   --firefoxcss-item-bg-color: light-dark(
     oklch(0.96 0.003 200),
     oklch(0.29 0.005 240)
   );
 
-  /* --- [2. Tabs & Audio Icons] --- */
+  /* --- [02. Tabs & Audio Icons] --- */
 
+  /* [2.1] Tab Background */
   --firefoxcss-tab-bg-color: light-dark(
     oklch(0.94 0.003 200),
     oklch(0.35 0.005 240)
@@ -32,7 +33,6 @@
     oklch(0.34 0 0),
     oklch(1 0 0 / 0.65)
   );
-
   --firefoxcss-normal-tabs-box-shadow: 1px 1px 1px -1px
     light-dark(transparent, oklch(0 0 0 / 0.4));
   --firefoxcss-tab-multiselect-outline: light-dark(
@@ -40,7 +40,7 @@
     oklch(1 0 0 / 0.1)
   );
 
-  /* Tab audio (speaker) icon states */
+  /* [2.2] Tab audio (speaker) icon states */
   --firefoxcss-tab-speaker-color: light-dark(oklch(0.29 0 0), oklch(0.83 0 0));
   --firefoxcss-tab-speaker-icon-color: light-dark(
     oklch(0.14 0 0),
@@ -56,12 +56,14 @@
   );
 
   /* --- [3. Bookmarks Bar & Page Load Flash] --- */
+
   --firefoxcss-bookmarks-bg-color: var(--firefoxcss-item-bg-color);
   /* Page Load Flash */
   --firefoxcss-bright-flash-color: var(--firefoxcss-main-bg-color);
 
   /* --- [4. Toolbar & New Tab Buttons] --- */
 
+  /* [4.1] Toolbar Buttons*/
   --firefoxcss-toolbar-button-box-shadow: light-dark(
     oklch(0 0 0 / 0),
     oklch(0 0 0 / 0.3)
@@ -71,7 +73,7 @@
     oklch(0 0 0 / 0.3)
   );
 
-  /* New Tab button states */
+  /* [4.2] New Tab button states */
   --firefoxcss-new-tab-button-active: light-dark(
     oklch(0.92 0.004 200),
     oklch(0.27 0.005 240)
@@ -89,7 +91,7 @@
     oklch(0 0 0 / 0.5)
   );
 
-  /* --- [5. Url Bar and Breakout] --- */
+  /* --- [05. Url Bar and Breakout] --- */
   --firefoxcss-url-dark-border: color-mix(
     in srgb,
     var(--firefoxcss-main-bg-color) 0%,
@@ -135,7 +137,7 @@
     oklch(0.67 0 0 / 0.35)
   );
 
-  /* --- [6. Context Menu & Customize View] --- */
+  /* --- [06. Context Menu & Customize View] --- */
   --firefoxcss-context-menu-top-color: light-dark(
     oklch(0.96 0.004 240),
     oklch(0.18 0 0 / 0.81)
@@ -163,7 +165,7 @@
     oklch(0.2 0.005 240)
   );
 
-  /* --- [7. Miscellaneous & Layout Sizing] --- */
+  /* --- [07. Miscellaneous & Layout Sizing] --- */
   --firefoxcss-top-bar-border-bottom-color: light-dark(
     oklch(0 0 0 / 0.1),
     oklch(0.17 0 0 / 0.2)
@@ -200,7 +202,7 @@
   --panel-padding-block: 3px 1px !important;
   --panel-subview-body-padding: 4px 0px !important;
 
-  /* --- [8. Firefox Native Overrides] --- */
+  /* --- [08. Firefox Native Overrides] --- */
   --toolbarbutton-hover-background: light-dark(
     oklch(0.75 0.004 200 / 0.35),
     oklch(0.67 0 0 / 0.35)
