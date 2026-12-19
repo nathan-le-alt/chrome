@@ -1,6 +1,8 @@
 /*
-Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
-*/
+ * TABS & TABBAR (HORIZONTAL, NATIVE VERTICAL, SPLIT VIEWS)
+ */
+
+/* --- [01. Base Tab Height & Active/Inactive Status] --- */
 
 :root {
   --tab-min-height: 32px !important;
@@ -63,6 +65,8 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   opacity: 0.8 !important;
   transition: opacity 100ms ease !important;
 }
+
+/* --- [02. Tab Backgrounds, Close Button & Drag Blur] ---*/
 
 /* Inactive tab hover: swaps to hover color when mouse is over */
 :root:not([lwtheme])
@@ -134,7 +138,7 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   backdrop-filter: blur(12px);
 }
 
-/* Horizontal Layout */
+/* --- [03. Horizontal Layout] --- */
 
 @media not -moz-pref("sidebar.verticalTabs") {
   .tab-audio-button {
@@ -248,7 +252,7 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   }
 }
 
-/* Native Vertical Tabs Layout */
+/* --- [04. Native Vertical Tabs Layout] --- */
 
 @media -moz-pref("sidebar.verticalTabs") {
   .tabbrowser-tab
@@ -281,6 +285,8 @@ Tabs & Tabbar (Horizontal, Native Vertical, Split Views)
   }
 }
 
+/* --- [05. Tab Groups & Centered Tabs] --- */
+
 tab-group[collapsed] > .tabbrowser-tab {
   visibility: collapse !important;
 }
@@ -297,7 +303,7 @@ tab-group[collapsed] > .tabbrowser-tab {
   }
 }
 
-/* Split View Fixes */
+/* --- [06. Split View Fixes] --- */
 
 #tabbrowser-tabpanels[splitview] .split-view-splitter {
   border: 1px solid transparent !important;
@@ -403,6 +409,8 @@ tab-group[collapsed] > .tabbrowser-tab {
     }
   }
 }
+
+/* --- [07. Containers, Unloaded Tabs & Preview Panel] --- */
 
 #TabsToolbar
   #tabbrowser-tabs

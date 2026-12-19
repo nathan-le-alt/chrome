@@ -1,8 +1,8 @@
 /*
-WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
-*/
+ * WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
+ */
 
-/* --- [1. Window Control Buttons (Windows)] --- */
+/* --- [01. Window Control Buttons (Windows)] --- */
 
 @media (-moz-platform: windows) {
   .titlebar-buttonbox-container {
@@ -164,7 +164,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [2. Miscellaneous Status Panel & Menus] --- */
+/* --- [02. Miscellaneous Status Panel & Menus] --- */
 
 #statuspanel-label {
   background-color: light-dark(oklch(0.98 0.004 200), black) !important;
@@ -208,7 +208,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   display: initial !important;
 }
 
-/* --- [3. Theme Colors & Backgrounds] --- */
+/* --- [03. Theme Colors & Backgrounds] --- */
 
 :root[privatebrowsingmode="temporary"] {
   --tabpanel-background-color: var(--firefoxcss-main-bg-color) !important;
@@ -240,7 +240,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   filter: var(--firefoxcss-private-browsing-drop-shadow) !important;
 }
 
-/* --- [4. Linux Support] --- */
+/* --- [04. Linux Support] --- */
 
 @media (-moz-platform: linux) {
   #tabbrowser-tabs:not([secondarytext-unsupported]) .tab-label-container {
@@ -373,7 +373,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [5. Window Frame Styles] --- */
+/* --- [05. Window Frame Styles] --- */
 
 @media -moz-pref("mod.main.window.frame.style-1") or -moz-pref("mod.main.window.frame.style-2") {
   #tabbrowser-tabpanels[splitview] .split-view-panel.split-view-panel-active {
@@ -462,7 +462,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [6. Transparent & Centered Bookmarks Bar] --- */
+/* --- [06. Transparent & Centered Bookmarks Bar] --- */
 
 @media -moz-pref("mod.transparent.bookmarks-bar") or -moz-pref("mod.transparent.bookmarks-bar.centered") {
   :root {
@@ -512,7 +512,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [7. Floating Pop-out Search Bar] --- */
+/* --- [07. Floating Pop-out Search Bar] --- */
 
 @media -moz-pref("mod.popout.searchbar") or -moz-pref("mod.popout.searchbar.no-animation") {
   @keyframes mod-urlbarFlyIn2 {
@@ -569,7 +569,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [8. System-wide Blurs] --- */
+/* --- [08. System-wide Blurs] --- */
 
 @media -moz-pref("mod.panel-menu.blur") or -moz-pref("mod.searchbar.blur") or -moz-pref("mod.vertical-tabs.expand.blur") or -moz-pref("mod.combined.extra.blur") {
   @media -moz-pref("mod.panel-menu.blur") or -moz-pref("mod.combined.extra.blur") {
@@ -640,7 +640,7 @@ WINDOW CONTROLS, PLATFORM FIXES, MODS & BLURS
   }
 }
 
-/* --- [9. Permanent Pre-tab Spacer Removal] --- */
+/* --- [09. Permanent Pre-tab Spacer Removal] --- */
 
 /* #TabsToolbar .titlebar-spacer[type="pre-tabs"],
 #TabsToolbar .titlebar-spacer[type="post-tabs"],

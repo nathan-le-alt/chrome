@@ -1,6 +1,8 @@
 /*
-Address Bar, Search Bar, and Navbar Buttons
-*/
+ * ADDRESS BAR, SEARCH BAR, AND NAVBAR BUTTONS
+ */
+
+/* --- [01. URL Bar & Search Bar Base Styling] --- */
 
 :root {
   --urlbar-min-height: var(--firefoxcss-searchbar-height) !important;
@@ -95,6 +97,8 @@ Address Bar, Search Bar, and Navbar Buttons
   box-shadow: none !important;
   background-color: transparent !important;
 }
+
+/* --- [02. Navbar, Back/Forward & New Tab Buttons] --- */
 
 .private-browsing-indicator-with-label,
 .private-browsing-indicator {
@@ -245,7 +249,7 @@ toolbar
   padding-right: 0px !important;
 }
 
-/* Search Mode Switcher */
+/* --- [03. Search Mode Switcher & Go Buttons] --- */
 
 /* @media -moz-pref("browser.urlbar.searchModeSwitcher.featureGate") or -moz-pref("browser.urlbar.scotchBonnet.enableOverride") {
     #urlbar[searchmode] .searchmode-switcher {
@@ -296,7 +300,7 @@ toolbar
   display: none !important;
 }
 
-/* Url Auto Hide Buttons & Search Mode Switcher */
+/* --- [04. Auto-Hide URL Bar Buttons (Trust Panel Branch)] --- */
 
 @media not -moz-pref("mod.search.info.buttons.show.always") {
   @media -moz-pref("browser.urlbar.trustPanel.featureGate") {
@@ -569,7 +573,8 @@ toolbar
     }
   }
 
-  /* Fallback Branch */
+  /* --- [05. Auto-Hide URL Bar Buttons (Fallback Branch)] --- */
+
   @media not -moz-pref("browser.urlbar.trustPanel.featureGate") {
     .urlbar-page-action,
     .urlbar-revert-button,
@@ -794,6 +799,8 @@ toolbar
     }
   }
 }
+
+/* --- [06. Force-Hide Search Mode Switcher] --- */
 
 /* Completely hide the search mode switcher button in the URL bar */
 .searchmode-switcher,

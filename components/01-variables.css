@@ -1,9 +1,9 @@
 /*
-Global Variables & Native Overrides
-*/
+ * GLOBAL VARIABLES & NATIVE OVERRIDES
+ */
 
 :root {
-  /* Base Surface Colors */
+  /* --- [1. Base Surface Colors] --- */
 
   /* Darkest surface: urlbar, active tab */
   --firefoxcss-main-bg-color: light-dark(
@@ -17,7 +17,7 @@ Global Variables & Native Overrides
     oklch(0.29 0.005 240)
   );
 
-  /* Tabs */
+  /* --- [2. Tabs & Audio Icons] --- */
 
   --firefoxcss-tab-bg-color: light-dark(
     oklch(0.94 0.003 200),
@@ -55,15 +55,12 @@ Global Variables & Native Overrides
     oklch(0.83 0 0)
   );
 
-  /* Bookmarks Bar */
-
+  /* --- [3. Bookmarks Bar & Page Load Flash] --- */
   --firefoxcss-bookmarks-bg-color: var(--firefoxcss-item-bg-color);
-
   /* Page Load Flash */
-
   --firefoxcss-bright-flash-color: var(--firefoxcss-main-bg-color);
 
-  /* Toolbar Buttons */
+  /* --- [4. Toolbar & New Tab Buttons] --- */
 
   --firefoxcss-toolbar-button-box-shadow: light-dark(
     oklch(0 0 0 / 0),
@@ -92,8 +89,7 @@ Global Variables & Native Overrides
     oklch(0 0 0 / 0.5)
   );
 
-  /* Url Bar and Breakout */
-
+  /* --- [5. Url Bar and Breakout] --- */
   --firefoxcss-url-dark-border: color-mix(
     in srgb,
     var(--firefoxcss-main-bg-color) 0%,
@@ -139,8 +135,7 @@ Global Variables & Native Overrides
     oklch(0.67 0 0 / 0.35)
   );
 
-  /* Context Menu */
-
+  /* --- [6. Context Menu & Customize View] --- */
   --firefoxcss-context-menu-top-color: light-dark(
     oklch(0.96 0.004 240),
     oklch(0.18 0 0 / 0.81)
@@ -154,9 +149,7 @@ Global Variables & Native Overrides
     oklch(0.75 0.004 240 / 0.15),
     oklch(0.67 0 0 / 0.15)
   );
-
   /* Customize Toolbar View */
-
   --firefoxcss-customize-view-dashed-outline: light-dark(
     oklch(0 0 0 / 0.2),
     oklch(1 0 0 / 0.25)
@@ -170,8 +163,7 @@ Global Variables & Native Overrides
     oklch(0.2 0.005 240)
   );
 
-  /* Miscellaneous & Layout */
-
+  /* --- [7. Miscellaneous & Layout Sizing] --- */
   --firefoxcss-top-bar-border-bottom-color: light-dark(
     oklch(0 0 0 / 0.1),
     oklch(0.17 0 0 / 0.2)
@@ -187,7 +179,6 @@ Global Variables & Native Overrides
     oklch(0.98 0.004 200),
     var(--firefoxcss-main-bg-color)
   );
-
   --firefoxcss-top-bar-border-bottom-size: 1px;
   --firefoxcss-border-radius: 10px;
   --firefoxcss-control-buttons-margin: 55px;
@@ -198,7 +189,6 @@ Global Variables & Native Overrides
   --urlbar-inner-border-radius: calc(
     var(--firefoxcss-border-radius) - 2px
   ) !important;
-
   --toolbarbutton-padding-outer: 2px !important;
   --toolbarbutton-padding-inner: 6px !important;
   --panel-menuitem-padding-block: 6px !important;
@@ -210,7 +200,7 @@ Global Variables & Native Overrides
   --panel-padding-block: 3px 1px !important;
   --panel-subview-body-padding: 4px 0px !important;
 
-  /* Firefox Native Overrides */
+  /* --- [8. Firefox Native Overrides] --- */
   --toolbarbutton-hover-background: light-dark(
     oklch(0.75 0.004 200 / 0.35),
     oklch(0.67 0 0 / 0.35)
@@ -257,7 +247,6 @@ Global Variables & Native Overrides
     var(--panel-background-color),
     var(--firefoxcss-main-bg-color)
   ) !important;
-
   /* Global Font Override */
   font-family: monospace !important;
   /* default windows font size: 12px */
