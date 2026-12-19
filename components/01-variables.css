@@ -185,7 +185,7 @@
     var(--firefoxcss-main-bg-color)
   );
   --firefoxcss-top-bar-border-bottom-size: 1px;
-  --firefoxcss-border-radius: 10px;
+  --firefoxcss-border-radius: 8px;
   --firefoxcss-control-buttons-margin: 55px;
   --firefoxcss-tab-min-width: 80px;
   --firefoxcss-tab-max-width: 220px;

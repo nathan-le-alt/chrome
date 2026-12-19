@@ -4,7 +4,13 @@
 
 /* // 01 - Typography Overrides */
 
-/* Monospace UI elements */
+/* Un-bold account name/email ("nathan.le") in the main & Account menus */
+#appMenu-header-description,
+#PanelUI-fxa-menu-manage-account-email {
+  font-weight: 500 !important;
+}
+
+/* -- Monospace UI elements */
 #appMenu-popup,
 #appMenu-popupPanel,
 .panelMenuPanel,
@@ -24,7 +30,7 @@ button[part="dialog-button"],
   font-family: monospace !important;
 }
 
-/* UI elements reverting to system sans-serif */
+/* -- UI elements reverting to system sans-serif */
 #unified-extensions-view .panel-subview-body,
 #unified-extensions-view #unified-extensions-manage-extensions,
 #appMenu-mainView .panel-subview-body,

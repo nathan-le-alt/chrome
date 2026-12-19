@@ -13,13 +13,13 @@
 }
 
 #urlbar-results span {
-  font-weight: 300 !important;
+  font-weight: 400 !important;
 }
 
 #urlbar,
 #searchbar {
   font-size: 1.1rem !important;
-  font-weight: 300 !important;
+  font-weight: 400 !important;
 }
 
 #urlbar #urlbar-input {
@@ -32,13 +32,13 @@
   border-radius: 0 !important;
 }
 
-:root:not([lwtheme]) #urlbar .urlbar-input::placeholder,
-:root:not([lwtheme]) #urlbar .searchbar-textbox::placeholder {
+#urlbar .urlbar-input::placeholder,
+#urlbar .searchbar-textbox::placeholder {
   color: color-mix(in srgb, currentColor 80%, transparent) !important;
   opacity: 0.8 !important;
 }
 
-:root:not([lwtheme]) #urlbar[focused] .urlbar-input::placeholder {
+#urlbar[focused] .urlbar-input::placeholder {
   opacity: 0.4 !important;
 }
 
@@ -89,6 +89,31 @@
 
 .urlbarView-background {
   border-radius: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.25),
+    0 0 20px rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Align urlbar background and dropdown width with the input container */
+#urlbar[open] > .urlbar-background,
+#urlbar[popover-open] > .urlbar-background,
+#urlbar[open] .urlbarView,
+#urlbar[popover-open] .urlbarView,
+#urlbar[open] .urlbarView-background,
+#urlbar[popover-open] .urlbarView-background {
+  margin-inline: 0 !important;
+  inset-inline: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Remove the 8px horizontal margin/padding offset on the input container */
+#urlbar[open] > .urlbar-input-container,
+#urlbar[popover-open] > .urlbar-input-container {
+  margin-inline: 0 !important;
+  padding-inline: 0 !important;
+  width: 100% !important;
 }
 
 #nav-bar #search-container #searchbar {
