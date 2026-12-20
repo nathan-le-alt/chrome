@@ -140,3 +140,64 @@ menupopup,
 #full-page-translations-panel {
   font-size: 12.5px !important;
 }
+
+/* // 06 - Form History / Autocomplete Dropdown */
+
+#PopupAutoComplete {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  --panel-background: transparent !important;
+  --panel-border-color: transparent !important;
+  --panel-border-radius: 8px !important;
+  margin-top: 4px !important; /* gap between input box and popup */
+}
+
+.autocomplete-richlistbox,
+.autocomplete-row-item-container {
+  background-color: #252526 !important;
+  color: #d4d4d4 !important;
+  border: 1px solid #454545 !important;
+  border-radius: 8px !important;
+  padding: 4px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+richlistitem.autocomplete-row-item,
+autocomplete-row-item {
+  font-family: monospace !important;
+  color: #d4d4d4 !important;
+  border-radius: 4px !important;
+}
+
+richlistitem.autocomplete-row-item[selected="true"],
+richlistitem.autocomplete-row-item:hover {
+  background-color: #04395e !important;
+  color: #ffffff !important;
+}
+
+.autocomplete-richlistbox,
+.autocomplete-row-item-container {
+  background-color: #252526 !important;
+  color: #d4d4d4 !important;
+  border: 1px solid #454545 !important;
+  border-radius: 8px !important;
+  padding: 4px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+  max-height: 152px !important; /* ~4 rows; tweak by ±32px per row if needed */
+  overflow-y: auto !important;
+}
+
+@media (-moz-platform: windows) {
+  richlistitem.autocomplete-row-item,
+  autocomplete-row-item {
+    font-size: 12.5px !important;
+  }
+}
+
+@media (-moz-platform: linux) {
+  richlistitem.autocomplete-row-item,
+  autocomplete-row-item {
+    font-size: 12px !important;
+  }
+}
