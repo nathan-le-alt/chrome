@@ -253,9 +253,9 @@
     var(--panel-background-color),
     var(--firefoxcss-main-bg-color)
   ) !important;
+
   /* Global Font Override */
   font-family: monospace !important;
-  /* default windows font size: 12px */
 }
 
 :root:not([lwtheme]) {
@@ -264,4 +264,20 @@
 
 tooltip {
   font-family: monospace !important;
+}
+
+/* Windows font size */
+@media (-moz-platform: windows) {
+  :root,
+  tooltip {
+    font-size: 12.5px !important;
+  }
+}
+
+/* Linux font size */
+@media (-moz-platform: linux) {
+  :root,
+  tooltip {
+    font-size: 12px !important;
+  }
 }
