@@ -12,7 +12,12 @@
   font-family: monospace !important;
 }
 
-#urlbar-results span {
+#urlbar-results span,
+#urlbar-results strong,
+.urlbarView-title,
+.urlbarView-title strong,
+.urlbarView-url,
+.urlbarView-url strong {
   font-weight: 400 !important;
 }
 
