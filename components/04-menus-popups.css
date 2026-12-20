@@ -151,7 +151,7 @@ menupopup,
   --panel-background: transparent !important;
   --panel-border-color: transparent !important;
   --panel-border-radius: var(--firefoxcss-border-radius) !important;
-  margin-top: 4px !important;
+  padding-top: 4px !important;
 }
 
 .autocomplete-richlistbox,
@@ -162,7 +162,8 @@ menupopup,
   border-radius: var(--firefoxcss-border-radius) !important;
   padding: 4px !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
-  max-height: 152px !important; /* ~4 rows */
+  box-sizing: border-box !important;
+  max-height: 148px !important; /* 3 rows (44.5px × 3) + 8px padding + 2px border */
   overflow-y: auto !important;
 }
 
