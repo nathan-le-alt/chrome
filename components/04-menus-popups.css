@@ -144,48 +144,48 @@ menupopup,
 /* // 06 - Form History / Autocomplete Dropdown */
 
 #PopupAutoComplete {
+  color-scheme: dark !important;
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
   --panel-background: transparent !important;
   --panel-border-color: transparent !important;
-  --panel-border-radius: 8px !important;
-  margin-top: 4px !important; /* gap between input box and popup */
+  --panel-border-radius: var(--firefoxcss-border-radius) !important;
+  margin-top: 4px !important;
 }
 
 .autocomplete-richlistbox,
 .autocomplete-row-item-container {
-  background-color: #252526 !important;
-  color: #d4d4d4 !important;
-  border: 1px solid #454545 !important;
-  border-radius: 8px !important;
+  background-color: var(--dark-menu-background-color) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--dark-menu-border-color) !important;
+  border-radius: var(--firefoxcss-border-radius) !important;
   padding: 4px !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+  max-height: 152px !important; /* ~4 rows */
+  overflow-y: auto !important;
 }
 
 richlistitem.autocomplete-row-item,
 autocomplete-row-item {
   font-family: monospace !important;
-  color: #d4d4d4 !important;
-  border-radius: 4px !important;
+  color: #ffffff !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  /* Override the inner shadow-DOM hover color */
+  --row-item-hover-background-color: var(
+    --dark-menuitem-hover-background-color
+  ) !important;
+  --row-item-selected-background-color: var(
+    --dark-menuitem-hover-background-color
+  ) !important;
 }
 
 richlistitem.autocomplete-row-item[selected="true"],
 richlistitem.autocomplete-row-item:hover {
-  background-color: #04395e !important;
+  background-color: transparent !important;
   color: #ffffff !important;
-}
-
-.autocomplete-richlistbox,
-.autocomplete-row-item-container {
-  background-color: #252526 !important;
-  color: #d4d4d4 !important;
-  border: 1px solid #454545 !important;
-  border-radius: 8px !important;
-  padding: 4px !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
-  max-height: 152px !important; /* ~4 rows; tweak by ±32px per row if needed */
-  overflow-y: auto !important;
 }
 
 @media (-moz-platform: windows) {
