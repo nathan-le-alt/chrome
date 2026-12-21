@@ -10,6 +10,18 @@
   font-weight: 500 !important;
 }
 
+/* Dialog title ("localhost:5000") & Resend/Cancel buttons */
+#commonDialogWindow #titleText,
+#commonDialogWindow #infoTitle {
+  font-weight: 500 !important; /* change to 400, 500, or normal */
+}
+
+#commonDialogWindow dialog#commonDialog::part(dialog-button),
+#commonDialogWindow button[part="dialog-button"],
+button[part="dialog-button"] {
+  font-weight: 500 !important;
+}
+
 /* -- Monospace UI elements */
 #appMenu-popup,
 #appMenu-popupPanel,
