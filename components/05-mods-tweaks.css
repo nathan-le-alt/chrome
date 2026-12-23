@@ -717,8 +717,8 @@
   margin: 0 !important;
 }
 
-/* -- New tab opening animation */
-@media -moz-pref("mod.animation.newtab") {
+/* -- Tab opening and closing animations */
+@media -moz-pref("mod.animation.tab") {
   @keyframes uc-tab-in {
     from {
       opacity: 0;
@@ -730,12 +730,37 @@
     }
   }
 
+  @keyframes uc-tab-out {
+    from {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(8px) scale(0.95);
+    }
+  }
+
+  /* Opening */
   .tabbrowser-tab > .tab-stack {
     animation: uc-tab-in 200ms ease-out backwards;
   }
 
+  /* Closing */
+  .tabbrowser-tab:not([fadein]):not([pinned]) > .tab-stack {
+    animation: uc-tab-out 200ms ease-in forwards;
+  }
+
+  /* Keep the closing tab around long enough to be seen */
+  #tabbrowser-tabs .tabbrowser-tab:not([fadein]):not([pinned]) {
+    transition:
+      min-width 200ms ease-in,
+      max-width 200ms ease-in !important;
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    .tabbrowser-tab > .tab-stack {
+    .tabbrowser-tab > .tab-stack,
+    .tabbrowser-tab:not([fadein]):not([pinned]) > .tab-stack {
       animation: none;
     }
   }
