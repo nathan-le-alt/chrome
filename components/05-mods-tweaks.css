@@ -689,7 +689,7 @@
     appearance: menupopup !important;
     --panel-background-color: light-dark(
       oklch(1 0 0 / 0.75),
-      oklch(0.18 0 0 / 0.75)
+      oklch(0.12 0 0 / 0.75)
     ) !important;
   }
 
