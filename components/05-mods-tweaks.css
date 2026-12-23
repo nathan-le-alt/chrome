@@ -751,13 +751,6 @@
     animation: uc-tab-out 180ms ease-in forwards;
   }
 
-  /* Keep the closing tab around long enough to be seen */
-  #tabbrowser-tabs .tabbrowser-tab:not([fadein]):not([pinned]) {
-    transition:
-      min-width 200ms ease-in,
-      max-width 200ms ease-in !important;
-  }
-
   @media (prefers-reduced-motion: reduce) {
     .tabbrowser-tab > .tab-stack,
     .tabbrowser-tab:not([fadein]):not([pinned]) > .tab-stack {
