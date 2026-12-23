@@ -514,10 +514,7 @@
 
 /* // 07 - Floating Pop-out Search Bar */
 
-@media -moz-pref("mod.animation.searchbar") {
-}
-
-@media -moz-pref("mod.popup.animation") {
+@media -moz-pref("mod.animation.popup") {
   @keyframes uc-popup-in {
     from {
       opacity: 0;
@@ -718,4 +715,28 @@
   border: none !important;
   box-shadow: none !important;
   margin: 0 !important;
+}
+
+/* -- New tab opening animation */
+@media -moz-pref("mod.animation.newtab") {
+  @keyframes uc-tab-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .tabbrowser-tab > .tab-stack {
+    animation: uc-tab-in 200ms ease-out backwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tabbrowser-tab > .tab-stack {
+      animation: none;
+    }
+  }
 }
