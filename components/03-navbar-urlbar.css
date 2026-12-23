@@ -88,7 +88,8 @@
   & > .urlbar-input-container {
     height: var(--urlbar-height) !important;
     padding-block: 1px !important;
-    padding-inline: 1px !important;
+    padding-inline: 6px !important; /* was 1px */
+    box-sizing: border-box !important;
   }
 }
 
@@ -118,8 +119,9 @@
 #urlbar[open] > .urlbar-input-container,
 #urlbar[popover-open] > .urlbar-input-container {
   margin-inline: 0 !important;
-  padding-inline: 0 !important;
+  padding-inline: 6px !important; /* was 0 */
   width: 100% !important;
+  box-sizing: border-box !important;
 }
 
 #nav-bar #search-container #searchbar {
