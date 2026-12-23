@@ -541,7 +541,7 @@
   tooltip,
   :root:has(#unified-extensions-button[open]) #unified-extensions-view,
   :root:has(#fxa-toolbar-menu-button[open]) #PanelUI-fxa {
-    animation: uc-popup-in 180ms ease-out backwards;
+    animation: uc-popup-in 200ms ease-out backwards;
   }
 
   @media (prefers-reduced-motion: reduce) {
