@@ -10,7 +10,7 @@
 
 /* -- Active tab: adds a white underline below the selected tab */
 .tabbrowser-tab[visuallyselected] .tab-content {
-  border-bottom: 2px solid light-dark(#1a1a1a, #ffffff) !important;
+  /* border-bottom: 2px solid light-dark(#1a1a1a, #ffffff) !important; */
   margin-bottom: 4px !important;
 }
 
@@ -436,4 +436,44 @@ tab-group[collapsed] > .tabbrowser-tab {
   #tabbrowser-tab-tooltip {
     display: none !important;
   }
+}
+
+/* // 08 - Active Tab Glow */
+
+.tabbrowser-tab[visuallyselected] .tab-background {
+  position: relative !important;
+}
+
+.tabbrowser-tab[visuallyselected] .tab-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 1px light-dark(rgb(0 0 0 / 0.2), rgb(255 255 255 / 0.45)),
+    0 0 6px 1px light-dark(rgb(0 0 0 / 0.2), rgb(255 255 255 / 0.4)),
+    inset 0 0 6px light-dark(rgb(0 0 0 / 0.08), rgb(255 255 255 / 0.15));
+}
+
+/* -- Inactive tab hover: faint glow that fades in */
+.tabbrowser-tab:not([visuallyselected]) .tab-background {
+  position: relative !important;
+}
+
+.tabbrowser-tab:not([visuallyselected]) .tab-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 1px light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.2)),
+    0 0 5px light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.2));
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.tabbrowser-tab:not([visuallyselected]):hover .tab-background::after {
+  opacity: 1;
 }
