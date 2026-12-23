@@ -34,7 +34,7 @@
 .urlbar-background,
 #urlbar .urlbar-input-container,
 #searchbar {
-  border-radius: 0 !important;
+  border-radius: 999px !important;
 }
 
 #urlbar .urlbar-input::placeholder,
@@ -64,7 +64,7 @@
 
 .urlbarView-row[selected],
 .urlbarView-row[row-selectable]:not([selected]):hover {
-  border-radius: 0 !important;
+  border-radius: 8 !important;
 }
 
 #urlbar[breakout] {
@@ -93,11 +93,12 @@
 }
 
 .urlbarView-background {
-  border-radius: 0 !important;
-  border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  border-radius: 16px !important;
+  border: 1px solid light-dark(rgb(0 0 0 / 0.15), rgb(255 255 255 / 0.25)) !important;
+  border-top: none !important;
   box-shadow:
-    0 0 8px rgba(255, 255, 255, 0.25),
-    0 0 20px rgba(255, 255, 255, 0.12) !important;
+    0 6px 12px -2px light-dark(rgb(0 0 0 / 0.12), rgb(255 255 255 / 0.18)),
+    0 12px 28px -4px light-dark(rgb(0 0 0 / 0.18), rgb(255 255 255 / 0.12)) !important;
 }
 
 /* Align urlbar background and dropdown width with the input container */
@@ -842,4 +843,14 @@ toolbar
 .searchmode-switcher-panel,
 #searchmode-switcher-panel {
   display: none !important;
+}
+
+/* -- Open URL bar: join the bar and dropdown into one rounded shape */
+#urlbar:is([open], [popover-open]) > .urlbar-background,
+#urlbar:is([open], [popover-open]) > .urlbar-input-container {
+  border-radius: 16px 16px 0 0 !important;
+}
+
+#urlbar:is([open], [popover-open]) .urlbarView-background {
+  border-radius: 0 0 16px 16px !important;
 }

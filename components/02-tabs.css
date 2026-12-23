@@ -9,10 +9,10 @@
 }
 
 /* -- Active tab: adds a white underline below the selected tab */
-.tabbrowser-tab[visuallyselected] .tab-content {
-  /* border-bottom: 2px solid light-dark(#1a1a1a, #ffffff) !important; */
-  margin-bottom: 4px !important;
-}
+/* .tabbrowser-tab[visuallyselected] .tab-content { */
+/* border-bottom: 2px solid light-dark(#1a1a1a, #ffffff) !important; */
+/*   margin-bottom: 4px !important; */
+/* } */
 
 /* -- Active tab: removes the default focus ring, shadow, and border Firefox draws around it */
 .tabbrowser-tab[visuallyselected] .tab-background {
@@ -471,7 +471,7 @@ tab-group[collapsed] > .tabbrowser-tab {
     0 0 0 1px light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.2)),
     0 0 5px light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.2));
   opacity: 0;
-  transition: opacity 0.15s ease-in-out;
+  transition: opacity 0.1s ease-in-out;
 }
 
 .tabbrowser-tab:not([visuallyselected]):hover .tab-background::after {

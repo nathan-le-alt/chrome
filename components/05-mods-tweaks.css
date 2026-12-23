@@ -514,58 +514,26 @@
 
 /* // 07 - Floating Pop-out Search Bar */
 
-@media -moz-pref("mod.popout.searchbar") or -moz-pref("mod.popout.searchbar.no-animation") {
-  @keyframes mod-urlbarFlyIn2 {
-    0% {
-      transform: translateY(-15%) scale(0.9);
+@media -moz-pref("mod.animation.searchbar") {
+  @keyframes uc-results-in {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
     }
-
-    100% {
-      transform: translateY(0) scale(1);
-    }
-  }
-
-  #urlbar:is([breakout][breakout-extend]) {
-    position: fixed !important;
-    width: 65vw !important;
-    max-width: 90vw !important;
-    min-width: 550px !important;
-
-    inset-inline-start: 0 !important;
-    inset-inline-end: 0 !important;
-    inset-block-start: 18% !important;
-    margin: 0 auto !important;
-    z-index: 9999 !important;
-
-    border-radius: var(--firefoxcss-border-radius) !important;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4) !important;
-
-    & > .urlbar-input-container {
-      height: 44px !important;
-      padding: 8px 12px !important;
-    }
-
-    .urlbarView {
-      margin-inline: 0 !important;
-      width: 100% !important;
-    }
-
-    @media not -moz-pref("mod.popout.searchbar.no-animation") {
-      animation: mod-urlbarFlyIn2 120ms cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+    to {
+      opacity: 1;
+      transform: translateY(0);
     }
   }
 
-  #navigator-toolbox
-    #urlbar:is([breakout][breakout-extend])
-    .urlbar-background {
-    border-radius: 0 !important;
-    border: 1px solid light-dark(oklch(1 0 0 / 0.6), oklch(0.74 0 0 / 0.145)) !important;
-    outline: 1px solid light-dark(oklch(0 0 0 / 0.08), oklch(0 0 0 / 0.4)) !important;
-    backdrop-filter: blur(9px) !important;
-    background-color: light-dark(
-      oklch(1 0 0 / 0.8),
-      oklch(0.23 0.005 240 / 0.8)
-    ) !important;
+  #urlbar:is([open], [popover-open]) #urlbar-results {
+    animation: uc-results-in 180ms ease-out backwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #urlbar:is([open], [popover-open]) #urlbar-results {
+      animation: none;
+    }
   }
 }
 
@@ -675,4 +643,15 @@
 
 :root[taskbartab][sizemode="maximized"] .titlebar-max {
   display: none !important;
+}
+
+/* -- Frosted URL bar dropdown */
+@media -moz-pref("mod.searchbar.blur") {
+  #urlbar .urlbarView-background {
+    background-color: light-dark(
+      oklch(1 0 0 / 0.75),
+      oklch(0.18 0 0 / 0.75)
+    ) !important;
+    backdrop-filter: blur(var(--uc-blur, 14px)) saturate(1.3) !important;
+  }
 }
