@@ -674,8 +674,8 @@
 @media -moz-pref("mod.searchbar.blur") {
   #urlbar .urlbarView-background {
     background-color: light-dark(
-      oklch(1 0 0 / 0.75),
-      oklch(0.18 0 0 / 0.75)
+      oklch(1 0 0 / 0.8),
+      oklch(0.18 0 0 / 0.8)
     ) !important;
     backdrop-filter: blur(var(--uc-blur, 14px)) saturate(1.3) !important;
   }
@@ -689,11 +689,12 @@
   panel#customizationui-widget-panel,
   #OtherBookmarks menupopup,
   #PersonalToolbar menupopup,
+  menupopup#contentAreaContextMenu,
   tooltip {
     appearance: menupopup !important;
     --panel-background-color: light-dark(
-      oklch(1 0 0 / 0.75),
-      oklch(0.12 0 0 / 0.75)
+      oklch(1 0 0 / 0.8),
+      oklch(0.18 0 0 / 0.8)
     ) !important;
   }
 
