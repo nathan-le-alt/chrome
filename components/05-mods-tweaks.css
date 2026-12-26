@@ -173,7 +173,7 @@
   ) !important;
   background-color: var(--panel-background-color) !important;
   border-radius: 4px !important;
-  border-color: none !important;
+  border: 1px solid light-dark(rgb(0 0 0 / 0.15), rgb(255 255 255 / 0.22)) !important;
   color: light-dark(black, white) !important;
   margin: 0 0 3px 3px !important;
   padding: 2px 4px !important;
