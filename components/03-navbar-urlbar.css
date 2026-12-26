@@ -856,3 +856,10 @@ toolbar
 #urlbar:is([open], [popover-open]) .urlbarView-background {
   border-radius: 0 0 16px 16px !important;
 }
+
+/* -- Change selection color */
+#urlbar-input::selection,
+#searchbar .searchbar-textbox::selection {
+  background-color: #0337a1 !important; /* Replace with your chosen blue */
+  color: #ffffff !important;
+}

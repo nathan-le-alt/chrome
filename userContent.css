@@ -245,3 +245,11 @@
     font-weight: 400 !important;
   }
 }
+
+/*
+ * 4. Global Text Selection Highlight
+ */
+::selection {
+  background-color: #0337a1 !important;
+  color: #ffffff !important;
+}
