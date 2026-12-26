@@ -167,12 +167,16 @@
 /* // 02 - Miscellaneous Status Panel & Menus */
 
 #statuspanel-label {
-  background-color: light-dark(oklch(0.98 0.004 200), black) !important;
+  --panel-background-color: light-dark(
+    oklch(0.92 0 0 / 0.8),
+    oklch(0.08 0 0 / 0.85)
+  ) !important;
+  background-color: var(--panel-background-color) !important;
   border-radius: 4px !important;
-  border-color: transparent !important;
+  border-color: none !important;
   color: light-dark(black, white) !important;
   margin: 0 0 3px 3px !important;
-  padding: 4px !important;
+  padding: 2px 4px !important;
 }
 
 #urlbar .search-one-offs .search-panel-one-offs-header-label {
@@ -407,7 +411,7 @@
     --uc-tweak-rounded-corners-padding3: var(
       --uc-tweak-rounded-corners-padding
     );
-    --uc-tweak-rounded-corners-radius: 10px;
+    --uc-tweak-rounded-corners-radius: 4px;
 
     @media -moz-pref("sidebar.verticalTabs") {
       --uc-tweak-rounded-corners-padding2: 0px;
@@ -443,10 +447,10 @@
       position: absolute;
       inset: 0;
       border-radius: inherit;
-      box-shadow:
-        var(--uc-tweak-rounded-corners-shadow, 0 0 transparent),
-        0 0 0 16px var(--browser-frame-bgcolor),
-        inset 0px 1px 0 0px oklch(1 0 0 / 0.06) !important;
+      /* box-shadow: */
+      /*   var(--uc-tweak-rounded-corners-shadow, 0 0 transparent), */
+      /*   0 0 0 16px var(--browser-frame-bgcolor), */
+      /*   inset 0px 1px 0 0px oklch(1 0 0 / 0.06) !important; */
       border: 1px solid hsla(0, 0%, 0%, 0.2) !important;
 
       @media -moz-pref("mod.main.window.frame.style-2") {
