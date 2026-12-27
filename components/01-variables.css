@@ -216,7 +216,7 @@
   ) !important;
   --urlbarview-background-color-selected: light-dark(
     color-mix(in srgb, currentColor 12%, transparent),
-    #0063e1
+    #0337a1
   ) !important;
   --urlbarView-hover-background: color-mix(
     in srgb,
