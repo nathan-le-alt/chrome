@@ -88,9 +88,22 @@
   & > .urlbar-input-container {
     height: var(--urlbar-height) !important;
     padding-block: 1px !important;
-    padding-inline: 6px !important; /* was 1px */
     box-sizing: border-box !important;
   }
+}
+
+/* Remove the 8px horizontal margin/padding offset on the input container */
+#urlbar[open] > .urlbar-input-container,
+#urlbar[popover-open] > .urlbar-input-container {
+  margin-inline: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Single source of truth for urlbar inner padding (closed, focused, and open) */
+#urlbar > .urlbar-input-container {
+  padding-inline: 8px !important;
+  box-sizing: border-box !important;
 }
 
 .urlbarView-background {
@@ -111,15 +124,6 @@
 #urlbar[popover-open] .urlbarView-background {
   margin-inline: 0 !important;
   inset-inline: 0 !important;
-  width: 100% !important;
-  box-sizing: border-box !important;
-}
-
-/* Remove the 8px horizontal margin/padding offset on the input container */
-#urlbar[open] > .urlbar-input-container,
-#urlbar[popover-open] > .urlbar-input-container {
-  margin-inline: 0 !important;
-  padding-inline: 6px !important; /* was 0 */
   width: 100% !important;
   box-sizing: border-box !important;
 }
