@@ -8,7 +8,7 @@
     font-family: monospace !important;
   }
 
-  /* Set standard font size for code editors, console messages, and inspector trees */
+  /* Set font size for editors, console, inspector tree, and rules/computed panes */
   .editor,
   .CodeMirror,
   .CodeMirror-code,
@@ -18,9 +18,14 @@
   .message-body,
   .webconsole-app,
   .markup-container,
-  .child.nodes {
-    font-size: 11px !important;
-    /* Adjust this number to your liking */
+  .child.nodes,
+  #ruleview-container,
+  .ruleview,
+  #computedview-container,
+  .computed-property-view,
+  .boxmodel-container,
+  .theme-body {
+    font-size: 12px !important; /* Change to 14px, 15px, etc. as preferred */
   }
 }
 
